@@ -1,0 +1,2053 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2",
+  "handoff_bytes": 52735,
+  "handoff_sha256": "65e4eaee83515cf15e30db0deef254a12c5395c6fc192111d9103128f8d187d0",
+  "checked_at": "2026-11-29T10:59:16.127970+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\author.py",
+      "bytes": 72586,
+      "sha256": "7e3fe6bca0c864f86f958a93dd7dbe49c4281967e980f0d8b20505cb18ad3e68",
+      "claimed": "7e3fe6bca0c864f86f958a93dd7dbe49c4281967e980f0d8b20505cb18ad3e68"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "14d119bddd41f213282e53a9360958b6e7318633e95987597fa1ff1a4b56509b",
+      "claimed": "14d119bddd41f213282e53a9360958b6e7318633e95987597fa1ff1a4b56509b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.sdfb",
+      "bytes": 283456,
+      "sha256": "fccad8351ebe83235daf36116dbd663268932b9b1da71889585d2ffd4dff0264",
+      "claimed": "fccad8351ebe83235daf36116dbd663268932b9b1da71889585d2ffd4dff0264"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.hmc",
+      "bytes": 12767903,
+      "sha256": "d089113e038ac15e5d69e7af0914793f7d17e6ecd6e5c15f06afa5267e4888d0",
+      "claimed": "d089113e038ac15e5d69e7af0914793f7d17e6ecd6e5c15f06afa5267e4888d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.hmc",
+      "bytes": 12767903,
+      "sha256": "d089113e038ac15e5d69e7af0914793f7d17e6ecd6e5c15f06afa5267e4888d0",
+      "claimed": "d089113e038ac15e5d69e7af0914793f7d17e6ecd6e5c15f06afa5267e4888d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\canonical-verify.log",
+      "bytes": 9841,
+      "sha256": "5ded3ddd8f41f58fa5b5c7bfa2b4578f730b2b8595d20a3b435fd99e2c73be26",
+      "claimed": "5ded3ddd8f41f58fa5b5c7bfa2b4578f730b2b8595d20a3b435fd99e2c73be26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\verification.json",
+      "bytes": 40459,
+      "sha256": "6da6473b9c87b6b7ef16436c9366171297ea61ad9b518f8bfcadcc2c6b62c11a",
+      "claimed": "6da6473b9c87b6b7ef16436c9366171297ea61ad9b518f8bfcadcc2c6b62c11a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave17\\variants\\right-bipartite-patella\\r2\\semantics\\assembly.n3",
+      "bytes": 3335,
+      "sha256": "b7da3994753d92aded968f80c3a747f84218b53fcae0ff817413f18a43229b16",
+      "claimed": "b7da3994753d92aded968f80c3a747f84218b53fcae0ff817413f18a43229b16"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\authoring-provenance.json",
+      "bytes": 1125,
+      "sha256": "78e4cf4430742b1c7c5fc68a7d7003e557e4c829c6682b7601f1ea65b0963717",
+      "claimed": "78e4cf4430742b1c7c5fc68a7d7003e557e4c829c6682b7601f1ea65b0963717"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\authorship.n3",
+      "bytes": 771,
+      "sha256": "678486e3b5875169b96899572eba718d9fa19cfeb037cd90b5f7922fcb4336fb",
+      "claimed": "678486e3b5875169b96899572eba718d9fa19cfeb037cd90b5f7922fcb4336fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\source-register.json",
+      "bytes": 3657,
+      "sha256": "121b5c2fedc7726e0e953a4d7a9a57214c2dcbd10d999c8eebbe13a459907122",
+      "claimed": "121b5c2fedc7726e0e953a4d7a9a57214c2dcbd10d999c8eebbe13a459907122"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\semantic-parity.json",
+      "bytes": 242043,
+      "sha256": "67a20607b0b23eb8e9b039675e3a6af5c573436cd89305dea62ea886441db920",
+      "claimed": "67a20607b0b23eb8e9b039675e3a6af5c573436cd89305dea62ea886441db920"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\native-model-validation.json",
+      "bytes": 4259,
+      "sha256": "8d0ad45fa8cd2b5d00dd656684294a74b649e7df8cc97a4190d9535af368010a",
+      "claimed": "8d0ad45fa8cd2b5d00dd656684294a74b649e7df8cc97a4190d9535af368010a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 4648,
+      "sha256": "7064b8aece11ea713dcdaeca942a2aa1d270a2852f8d12f99698df35eb3771dd",
+      "claimed": "7064b8aece11ea713dcdaeca942a2aa1d270a2852f8d12f99698df35eb3771dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\hmc-member-sha256.json",
+      "bytes": 10818,
+      "sha256": "c8bf0546bbd00af608c6e66267a09595375ce173089aa6749fe111504e1894a3",
+      "claimed": "c8bf0546bbd00af608c6e66267a09595375ce173089aa6749fe111504e1894a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\skl2-cavity-children.json",
+      "bytes": 2273,
+      "sha256": "eabf273e1d54b33f01fadfe78bdf27875b69409868ecd4e587a3b7a933696a8a",
+      "claimed": "eabf273e1d54b33f01fadfe78bdf27875b69409868ecd4e587a3b7a933696a8a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\repack.vibe",
+      "bytes": 6003,
+      "sha256": "73d827dc9b2321ed55f686966894d676d0bebf100572702a2aa93b498bcb9074",
+      "claimed": "73d827dc9b2321ed55f686966894d676d0bebf100572702a2aa93b498bcb9074"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\repack.log",
+      "bytes": 575,
+      "sha256": "810dc8f7fd90cb90471f44ea1d45d239758602e93a27fd6ce96b7ad581abe644",
+      "claimed": "810dc8f7fd90cb90471f44ea1d45d239758602e93a27fd6ce96b7ad581abe644"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\source.vibe",
+      "bytes": 212282,
+      "sha256": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900",
+      "claimed": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\element.n3",
+      "bytes": 18420,
+      "sha256": "d1c380d178bd5cce21c6e591c58fc91498824ece167c5886c9eaf1b80b730b12",
+      "claimed": "d1c380d178bd5cce21c6e591c58fc91498824ece167c5886c9eaf1b80b730b12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\element.q42",
+      "bytes": 12822,
+      "sha256": "a44979f5f87e28690f2fea84034081d1cc411d67fc5a03c12fccbb1f1660aec5",
+      "claimed": "a44979f5f87e28690f2fea84034081d1cc411d67fc5a03c12fccbb1f1660aec5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12822,
+      "sha256": "4c7bccc726a3c98e3aca4c43567479ad657f5efb422bcd27105cc3a49cf15b71",
+      "claimed": "4c7bccc726a3c98e3aca4c43567479ad657f5efb422bcd27105cc3a49cf15b71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\element.shacl.ttl",
+      "bytes": 2826,
+      "sha256": "422ed097a38dcea1571f837f93937b100cb3959a3740b4fc00f333af17fd0021",
+      "claimed": "422ed097a38dcea1571f837f93937b100cb3959a3740b4fc00f333af17fd0021"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\element.shex",
+      "bytes": 591,
+      "sha256": "1998b1e767e14b289cd1d98ab3a2983ab99d86e6fee58cc74c1a2a60951f06bd",
+      "claimed": "1998b1e767e14b289cd1d98ab3a2983ab99d86e6fee58cc74c1a2a60951f06bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 701,
+      "sha256": "1dfd49879966996f5c02af1fa97bf4fa7dce220a05214579e4c776075b79f197",
+      "claimed": "1dfd49879966996f5c02af1fa97bf4fa7dce220a05214579e4c776075b79f197"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 771,
+      "sha256": "678486e3b5875169b96899572eba718d9fa19cfeb037cd90b5f7922fcb4336fb",
+      "claimed": "678486e3b5875169b96899572eba718d9fa19cfeb037cd90b5f7922fcb4336fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 5502,
+      "sha256": "bc723d7f58b03a4ae93b15d24479707f90da7ba6a81c75b60ece1f8c85159dcb",
+      "claimed": "bc723d7f58b03a4ae93b15d24479707f90da7ba6a81c75b60ece1f8c85159dcb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\species.md",
+      "bytes": 2572,
+      "sha256": "4d0049591e1ab0d2baed0e5a286b93593fe3dd884c3b5614538bfdfc4457e5f5",
+      "claimed": "4d0049591e1ab0d2baed0e5a286b93593fe3dd884c3b5614538bfdfc4457e5f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e",
+      "claimed": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\bipartite-patellar-synchondrosis-cleft.sdfb",
+      "bytes": 116416,
+      "sha256": "e27009883c2720e52b9867c7c1452fd65a7ccce649ff23e999681e0789a8feed",
+      "claimed": "e27009883c2720e52b9867c7c1452fd65a7ccce649ff23e999681e0789a8feed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a",
+      "claimed": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\central-fibrocartilage-excision.sdfb",
+      "bytes": 624448,
+      "sha256": "fd299e818f26a75276d784c7227494d9cec5b47ac2ff31f2b1f8fa5e7891b687",
+      "claimed": "fd299e818f26a75276d784c7227494d9cec5b47ac2ff31f2b1f8fa5e7891b687"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a",
+      "claimed": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\central-retinacular-septum-excision.sdfb",
+      "bytes": 110656,
+      "sha256": "ef2be17ceb9334e27a5e7a7ac0c83fd39d0e8d0492ac58cbb8ad54e943c20074",
+      "claimed": "ef2be17ceb9334e27a5e7a7ac0c83fd39d0e8d0492ac58cbb8ad54e943c20074"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 5502,
+      "sha256": "bc723d7f58b03a4ae93b15d24479707f90da7ba6a81c75b60ece1f8c85159dcb",
+      "claimed": "bc723d7f58b03a4ae93b15d24479707f90da7ba6a81c75b60ece1f8c85159dcb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "89d6e27b1dac0f80ac7ed0dbebb6ae2b52d19962c9207eec70db412290369f56",
+      "claimed": "89d6e27b1dac0f80ac7ed0dbebb6ae2b52d19962c9207eec70db412290369f56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad",
+      "claimed": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\retinaculum-cutis-interlobular-cleft.sdfb",
+      "bytes": 110656,
+      "sha256": "c0d30c132d03d3a0e3a6d40ecd2e4a9e8427f1e69174be62bd4f5e5125be6947",
+      "claimed": "c0d30c132d03d3a0e3a6d40ecd2e4a9e8427f1e69174be62bd4f5e5125be6947"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\species.md",
+      "bytes": 2572,
+      "sha256": "4d0049591e1ab0d2baed0e5a286b93593fe3dd884c3b5614538bfdfc4457e5f5",
+      "claimed": "4d0049591e1ab0d2baed0e5a286b93593fe3dd884c3b5614538bfdfc4457e5f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\authoring\\excise-septum_mid.vibe",
+      "bytes": 28973,
+      "sha256": "a0dfe8c92acebbdffffe2b8e1c83db876e6a0d2ef1287717cd62ec734cad0a63",
+      "claimed": "a0dfe8c92acebbdffffe2b8e1c83db876e6a0d2ef1287717cd62ec734cad0a63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\authoring\\excise-synchondrosis.vibe",
+      "bytes": 35316,
+      "sha256": "706b71343d283adea3b9de935f44ccd2e239cbc327bf21c5dbce3400a7b10399",
+      "claimed": "706b71343d283adea3b9de935f44ccd2e239cbc327bf21c5dbce3400a7b10399"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\authoring\\primary.vibe",
+      "bytes": 209387,
+      "sha256": "773b8f8005d39b648d972593c18c297caa0540a6338aa8e3a56fb5c1d08f9042",
+      "claimed": "773b8f8005d39b648d972593c18c297caa0540a6338aa8e3a56fb5c1d08f9042"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\authoring\\probe.vibe",
+      "bytes": 212282,
+      "sha256": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900",
+      "claimed": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\authoring\\septum_mid.vibe",
+      "bytes": 14874,
+      "sha256": "0bf0228f3572eaa496e9cc4a4c81431e892e190354146ed024be3c5759ee1ea1",
+      "claimed": "0bf0228f3572eaa496e9cc4a4c81431e892e190354146ed024be3c5759ee1ea1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\authoring\\source.vibe",
+      "bytes": 212282,
+      "sha256": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900",
+      "claimed": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\authoring\\synchondrosis.vibe",
+      "bytes": 18101,
+      "sha256": "dc1b7837f84863f364ffbde323c3414e9409fdb47b3830ddbc23e9afd8933720",
+      "claimed": "dc1b7837f84863f364ffbde323c3414e9409fdb47b3830ddbc23e9afd8933720"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24",
+      "claimed": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "3df17e5011f71e94a684edd21999470a82ca11ef214502363ff1fdc06cc94b6f",
+      "claimed": "3df17e5011f71e94a684edd21999470a82ca11ef214502363ff1fdc06cc94b6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534",
+      "claimed": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c",
+      "claimed": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "86868e6acfdb11d91a85c1913ba01e4b651a9221dc1da4a21384af14a464bd3d",
+      "claimed": "86868e6acfdb11d91a85c1913ba01e4b651a9221dc1da4a21384af14a464bd3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "800500be541256815e33f2e381c62eab945af3e4dd4b0e06e3ab63f26ffb96c9",
+      "claimed": "800500be541256815e33f2e381c62eab945af3e4dd4b0e06e3ab63f26ffb96c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899",
+      "claimed": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "5fadb4e57e4d17bc9a4cf2e330494001a35092c1f66a9540965d15a87f6c35da",
+      "claimed": "5fadb4e57e4d17bc9a4cf2e330494001a35092c1f66a9540965d15a87f6c35da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "9b9a35eae2066faf151669c78c6a7426d187548becab3f2d7dd07acdcccfcf6f",
+      "claimed": "9b9a35eae2066faf151669c78c6a7426d187548becab3f2d7dd07acdcccfcf6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "05e410277cc59eea433423a3fd33c8459881ad186dbdf48aa4a19f803ed60ff9",
+      "claimed": "05e410277cc59eea433423a3fd33c8459881ad186dbdf48aa4a19f803ed60ff9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261",
+      "claimed": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "5146787e755197311adc2435949c8e128ec2563ea7956a99aae42400985d4112",
+      "claimed": "5146787e755197311adc2435949c8e128ec2563ea7956a99aae42400985d4112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22",
+      "claimed": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9",
+      "claimed": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996",
+      "claimed": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e",
+      "claimed": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\dissection\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29",
+      "claimed": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 771,
+      "sha256": "678486e3b5875169b96899572eba718d9fa19cfeb037cd90b5f7922fcb4336fb",
+      "claimed": "678486e3b5875169b96899572eba718d9fa19cfeb037cd90b5f7922fcb4336fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\sections\\axial-patellofemoral-facet-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "bb073fbeb0920636d906ee7e84da7e8bc31ecf9ca6db7877ac87e67690b59135",
+      "claimed": "bb073fbeb0920636d906ee7e84da7e8bc31ecf9ca6db7877ac87e67690b59135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\sections\\axial-patellofemoral-facet.json",
+      "bytes": 978,
+      "sha256": "68eb429db57ffbd4c9c6a92e33d589a94e20b7bc389b9510eaff5573c235bb35",
+      "claimed": "68eb429db57ffbd4c9c6a92e33d589a94e20b7bc389b9510eaff5573c235bb35"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d",
+      "claimed": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933",
+      "claimed": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\sections\\sagittal-adipose-septa-teaching-central-retinacular-septum-excision.json",
+      "bytes": 1276,
+      "sha256": "9f7f08a13732db3116eca051d4bb8e73e73fc349f5417da602c7fa22edbd77d5",
+      "claimed": "9f7f08a13732db3116eca051d4bb8e73e73fc349f5417da602c7fa22edbd77d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\sections\\sagittal-adipose-septa.json",
+      "bytes": 976,
+      "sha256": "e68948b0c4cd60edb5d2c05d83fa2a90f5c63c350feb8e856302e0df202e0cfe",
+      "claimed": "e68948b0c4cd60edb5d2c05d83fa2a90f5c63c350feb8e856302e0df202e0cfe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\semantics\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12822,
+      "sha256": "4c7bccc726a3c98e3aca4c43567479ad657f5efb422bcd27105cc3a49cf15b71",
+      "claimed": "4c7bccc726a3c98e3aca4c43567479ad657f5efb422bcd27105cc3a49cf15b71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\semantics\\element.n3",
+      "bytes": 18420,
+      "sha256": "d1c380d178bd5cce21c6e591c58fc91498824ece167c5886c9eaf1b80b730b12",
+      "claimed": "d1c380d178bd5cce21c6e591c58fc91498824ece167c5886c9eaf1b80b730b12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 12822,
+      "sha256": "a44979f5f87e28690f2fea84034081d1cc411d67fc5a03c12fccbb1f1660aec5",
+      "claimed": "a44979f5f87e28690f2fea84034081d1cc411d67fc5a03c12fccbb1f1660aec5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\semantics\\element.shacl.ttl",
+      "bytes": 2826,
+      "sha256": "422ed097a38dcea1571f837f93937b100cb3959a3740b4fc00f333af17fd0021",
+      "claimed": "422ed097a38dcea1571f837f93937b100cb3959a3740b4fc00f333af17fd0021"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\semantics\\element.shex",
+      "bytes": 591,
+      "sha256": "1998b1e767e14b289cd1d98ab3a2983ab99d86e6fee58cc74c1a2a60951f06bd",
+      "claimed": "1998b1e767e14b289cd1d98ab3a2983ab99d86e6fee58cc74c1a2a60951f06bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 701,
+      "sha256": "1dfd49879966996f5c02af1fa97bf4fa7dce220a05214579e4c776075b79f197",
+      "claimed": "1dfd49879966996f5c02af1fa97bf4fa7dce220a05214579e4c776075b79f197"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 307419,
+      "sha256": "646cddabe05d8842d7997766ea218b537845e88762be5ec1df322e3cba0ba184",
+      "claimed": "646cddabe05d8842d7997766ea218b537845e88762be5ec1df322e3cba0ba184"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 185143,
+      "sha256": "8716a0bd6f4b804fce3909b8f884d104fadd5a938159ba87ba5f5e721112f070",
+      "claimed": "8716a0bd6f4b804fce3909b8f884d104fadd5a938159ba87ba5f5e721112f070"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 267995,
+      "sha256": "8230bb6c1cd043cfcbe901156d7a9b188032477ea080714a01a9eb4520b315b7",
+      "claimed": "8230bb6c1cd043cfcbe901156d7a9b188032477ea080714a01a9eb4520b315b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\primary\\source.vibe",
+      "bytes": 209387,
+      "sha256": "773b8f8005d39b648d972593c18c297caa0540a6338aa8e3a56fb5c1d08f9042",
+      "claimed": "773b8f8005d39b648d972593c18c297caa0540a6338aa8e3a56fb5c1d08f9042"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\primary\\produce.log",
+      "bytes": 365,
+      "sha256": "35090dd085eb37467af94fdb4f86902a32e9da5655a662a28c3d7ea8c330d240",
+      "claimed": "35090dd085eb37467af94fdb4f86902a32e9da5655a662a28c3d7ea8c330d240"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\primary\\source-leaf.hmc",
+      "bytes": 2034094,
+      "sha256": "420817020ad3067ef6cafd585fcfacca1295a5f1151965f59758bcf757bddac4",
+      "claimed": "420817020ad3067ef6cafd585fcfacca1295a5f1151965f59758bcf757bddac4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\synchondrosis\\source.vibe",
+      "bytes": 18101,
+      "sha256": "dc1b7837f84863f364ffbde323c3414e9409fdb47b3830ddbc23e9afd8933720",
+      "claimed": "dc1b7837f84863f364ffbde323c3414e9409fdb47b3830ddbc23e9afd8933720"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\synchondrosis\\produce.log",
+      "bytes": 377,
+      "sha256": "c97867d826a8bf3177a305fc748f7e8f077bdc3518137bdb4fb84bcb140f758e",
+      "claimed": "c97867d826a8bf3177a305fc748f7e8f077bdc3518137bdb4fb84bcb140f758e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\synchondrosis\\source-leaf.hmc",
+      "bytes": 297338,
+      "sha256": "05101ce3f505ac199f2babdfa49a700a67fae5d7276fa8087bdfc3e402ef92c9",
+      "claimed": "05101ce3f505ac199f2babdfa49a700a67fae5d7276fa8087bdfc3e402ef92c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\septum_mid\\source.vibe",
+      "bytes": 14874,
+      "sha256": "0bf0228f3572eaa496e9cc4a4c81431e892e190354146ed024be3c5759ee1ea1",
+      "claimed": "0bf0228f3572eaa496e9cc4a4c81431e892e190354146ed024be3c5759ee1ea1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\septum_mid\\produce.log",
+      "bytes": 371,
+      "sha256": "9555944a1e9af3854bb5501302ebe0ac0d35a650d4b09c2b0d1a37796cac1ae8",
+      "claimed": "9555944a1e9af3854bb5501302ebe0ac0d35a650d4b09c2b0d1a37796cac1ae8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\septum_mid\\source-leaf.hmc",
+      "bytes": 272359,
+      "sha256": "2b120fb868a6b34077ac00609002fe64c50b5fc41e160bfd2cd1a2c9e800e5dd",
+      "claimed": "2b120fb868a6b34077ac00609002fe64c50b5fc41e160bfd2cd1a2c9e800e5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-synchondrosis\\source.vibe",
+      "bytes": 35316,
+      "sha256": "706b71343d283adea3b9de935f44ccd2e239cbc327bf21c5dbce3400a7b10399",
+      "claimed": "706b71343d283adea3b9de935f44ccd2e239cbc327bf21c5dbce3400a7b10399"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-synchondrosis\\produce.log",
+      "bytes": 391,
+      "sha256": "85bb8e6cf2b0f27bb54459cf11ddd9eb33e91d44c3b3b52a5038916c7a8af364",
+      "claimed": "85bb8e6cf2b0f27bb54459cf11ddd9eb33e91d44c3b3b52a5038916c7a8af364"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-synchondrosis\\source-leaf.hmc",
+      "bytes": 1367332,
+      "sha256": "6de5f74464242d6662830827ceab0125e3a42cccf55ac86586186ac452bafcdd",
+      "claimed": "6de5f74464242d6662830827ceab0125e3a42cccf55ac86586186ac452bafcdd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-septum_mid\\source.vibe",
+      "bytes": 28973,
+      "sha256": "a0dfe8c92acebbdffffe2b8e1c83db876e6a0d2ef1287717cd62ec734cad0a63",
+      "claimed": "a0dfe8c92acebbdffffe2b8e1c83db876e6a0d2ef1287717cd62ec734cad0a63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-septum_mid\\produce.log",
+      "bytes": 385,
+      "sha256": "8cd3cdab152097239ea5514f4a3030f45a553173d7e095cda78ae49c2351362e",
+      "claimed": "8cd3cdab152097239ea5514f4a3030f45a553173d7e095cda78ae49c2351362e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-septum_mid\\source-leaf.hmc",
+      "bytes": 322440,
+      "sha256": "a9bee85e938747786c2036fdeae79fea7fff2d0ba7c4b0f9b5fdf68c11c219ee",
+      "claimed": "a9bee85e938747786c2036fdeae79fea7fff2d0ba7c4b0f9b5fdf68c11c219ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\adipose-midseptum-footprint-exposure-preview\\front-view-assumed.png",
+      "bytes": 180101,
+      "sha256": "b3533d602ea464963c876d44e73532102d6466d2709affdae4c62906160dd01f",
+      "claimed": "b3533d602ea464963c876d44e73532102d6466d2709affdae4c62906160dd01f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\adipose-midseptum-footprint-exposure-preview\\side-view-assumed.png",
+      "bytes": 113013,
+      "sha256": "8e2d2a7ec4fa2e6962b0209e4c219ea622eb054e1dcdd32b194588bcc0ef8009",
+      "claimed": "8e2d2a7ec4fa2e6962b0209e4c219ea622eb054e1dcdd32b194588bcc0ef8009"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\adipose-midseptum-footprint-exposure-preview\\three-quarter-view-assumed.png",
+      "bytes": 227019,
+      "sha256": "74eeb36a44646e07b3d241896a690ba6a4f1d0fb268637d614547b23d34df229",
+      "claimed": "74eeb36a44646e07b3d241896a690ba6a4f1d0fb268637d614547b23d34df229"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-entire-model-preview\\front-view-assumed.png",
+      "bytes": 307419,
+      "sha256": "646cddabe05d8842d7997766ea218b537845e88762be5ec1df322e3cba0ba184",
+      "claimed": "646cddabe05d8842d7997766ea218b537845e88762be5ec1df322e3cba0ba184"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-entire-model-preview\\side-view-assumed.png",
+      "bytes": 185143,
+      "sha256": "8716a0bd6f4b804fce3909b8f884d104fadd5a938159ba87ba5f5e721112f070",
+      "claimed": "8716a0bd6f4b804fce3909b8f884d104fadd5a938159ba87ba5f5e721112f070"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-entire-model-preview\\three-quarter-view-assumed.png",
+      "bytes": 267995,
+      "sha256": "8230bb6c1cd043cfcbe901156d7a9b188032477ea080714a01a9eb4520b315b7",
+      "claimed": "8230bb6c1cd043cfcbe901156d7a9b188032477ea080714a01a9eb4520b315b7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-patella-preview\\front-view-assumed.png",
+      "bytes": 261659,
+      "sha256": "4dddb076f78aab6a45477f9ce582b2b27ab159658d925abf04c5b0322145b182",
+      "claimed": "4dddb076f78aab6a45477f9ce582b2b27ab159658d925abf04c5b0322145b182"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-patella-preview\\side-view-assumed.png",
+      "bytes": 145143,
+      "sha256": "23c2783da71d55b9bf1078e009271d97997430ca7384e8db4f9c9cebb33c447b",
+      "claimed": "23c2783da71d55b9bf1078e009271d97997430ca7384e8db4f9c9cebb33c447b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-patella-preview\\three-quarter-view-assumed.png",
+      "bytes": 225902,
+      "sha256": "c54a78e4ffd623e817f499b0e733fd7bd2c4f80637b08b431d38ffd34ff6609e",
+      "claimed": "c54a78e4ffd623e817f499b0e733fd7bd2c4f80637b08b431d38ffd34ff6609e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-superficial-adipose-preview\\front-view-assumed.png",
+      "bytes": 181496,
+      "sha256": "f3d516b5c0a2edc42b1454660c35e788df7e68a3d813630f87d520bc50db316b",
+      "claimed": "f3d516b5c0a2edc42b1454660c35e788df7e68a3d813630f87d520bc50db316b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-superficial-adipose-preview\\side-view-assumed.png",
+      "bytes": 113013,
+      "sha256": "8e2d2a7ec4fa2e6962b0209e4c219ea622eb054e1dcdd32b194588bcc0ef8009",
+      "claimed": "8e2d2a7ec4fa2e6962b0209e4c219ea622eb054e1dcdd32b194588bcc0ef8009"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\occupied-superficial-adipose-preview\\three-quarter-view-assumed.png",
+      "bytes": 230912,
+      "sha256": "3748e5751ab7ff0a2aef3cf2445f2906338c8412aff3ff26cd49e80054923f17",
+      "claimed": "3748e5751ab7ff0a2aef3cf2445f2906338c8412aff3ff26cd49e80054923f17"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\saupe-iii-bone-footprint-exposure-preview\\front-view-assumed.png",
+      "bytes": 246649,
+      "sha256": "2df3d33982d1050a8e2832a9534018e31c7232a4edc4365dca7cd3c1cfc249c1",
+      "claimed": "2df3d33982d1050a8e2832a9534018e31c7232a4edc4365dca7cd3c1cfc249c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\saupe-iii-bone-footprint-exposure-preview\\side-view-assumed.png",
+      "bytes": 141272,
+      "sha256": "2bdaad6f03c34a3012c94a3de60f889d8697d671ff17c52c652ac3e0608863aa",
+      "claimed": "2bdaad6f03c34a3012c94a3de60f889d8697d671ff17c52c652ac3e0608863aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\saupe-iii-bone-footprint-exposure-preview\\three-quarter-view-assumed.png",
+      "bytes": 210223,
+      "sha256": "73d716e259ea3136535274d39f85918afd1fa408df30527f22675b6f0e6dc121",
+      "claimed": "73d716e259ea3136535274d39f85918afd1fa408df30527f22675b6f0e6dc121"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\source.vibe",
+      "bytes": 212282,
+      "sha256": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900",
+      "claimed": "bc5e69e6cf4ed5436f4e313f87679f2fdddae91692bb0cc3c8ff67409bbf1900"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\produce.log",
+      "bytes": 348,
+      "sha256": "56e4178c88f7f2082417a4bb4081b4bfc2ccb5e33fd3810d93b3dba1e7a6a449",
+      "claimed": "56e4178c88f7f2082417a4bb4081b4bfc2ccb5e33fd3810d93b3dba1e7a6a449"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\source-leaf.hmc",
+      "bytes": 1834847,
+      "sha256": "027b960bffe60862cebcef7693abf578fb073fc412fda72ac4f8864c7fdf6c3b",
+      "claimed": "027b960bffe60862cebcef7693abf578fb073fc412fda72ac4f8864c7fdf6c3b"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.hmc",
+      "bytes": 12751535,
+      "sha256": "d7d4592936ab1639bb6ac09eb23aabe64592e31b90a2fe8713af838b2f2277d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.hmc",
+      "bytes": 12751518,
+      "sha256": "20e312068ef3b0f5b4a8f8b32e5f190b2f4c2515db2346e1e87134277ffabb4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\source-leaf.hmc",
+      "bytes": 1834847,
+      "sha256": "027b960bffe60862cebcef7693abf578fb073fc412fda72ac4f8864c7fdf6c3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.hmc",
+      "bytes": 12751518,
+      "sha256": "20e312068ef3b0f5b4a8f8b32e5f190b2f4c2515db2346e1e87134277ffabb4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\excise-septum_mid\\source-leaf.hmc",
+      "bytes": 322440,
+      "sha256": "a9bee85e938747786c2036fdeae79fea7fff2d0ba7c4b0f9b5fdf68c11c219ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\excise-synchondrosis\\source-leaf.hmc",
+      "bytes": 1367332,
+      "sha256": "6de5f74464242d6662830827ceab0125e3a42cccf55ac86586186ac452bafcdd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\primary\\source-leaf.hmc",
+      "bytes": 2034094,
+      "sha256": "420817020ad3067ef6cafd585fcfacca1295a5f1151965f59758bcf757bddac4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\septum_mid\\source-leaf.hmc",
+      "bytes": 272359,
+      "sha256": "2b120fb868a6b34077ac00609002fe64c50b5fc41e160bfd2cd1a2c9e800e5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\synchondrosis\\source-leaf.hmc",
+      "bytes": 297338,
+      "sha256": "05101ce3f505ac199f2babdfa49a700a67fae5d7276fa8087bdfc3e402ef92c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\source-leaf.hmc",
+      "bytes": 1834849,
+      "sha256": "7a08b4fb44a063ce03e7d59fd591767db3fb8c60f166f0a9e17853d41128b757"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\source-leaf.hmc",
+      "bytes": 1834854,
+      "sha256": "d442665d955cf40d31b17791efa873d03092f446f337a2c375f874c67f5afba3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\source-leaf.hmc",
+      "bytes": 1839037,
+      "sha256": "703d9f3d108f7b0523bf03c382dd71e3ed3f08a02e17e7ee20ea8b8c02d077a3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.hmc",
+      "bytes": 12751535,
+      "sha256": "d7d4592936ab1639bb6ac09eb23aabe64592e31b90a2fe8713af838b2f2277d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-septum_mid\\source-leaf.hmc",
+      "bytes": 322440,
+      "sha256": "a9bee85e938747786c2036fdeae79fea7fff2d0ba7c4b0f9b5fdf68c11c219ee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis\\source-leaf.hmc",
+      "bytes": 1367332,
+      "sha256": "6de5f74464242d6662830827ceab0125e3a42cccf55ac86586186ac452bafcdd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-coarse-field\\source-leaf.hmc",
+      "bytes": 351530,
+      "sha256": "acd6a9f8f0a0336424797373465ef46e8429705ed5555ff0dc8c9e6e3b842754"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-open-boundary\\source-leaf.hmc",
+      "bytes": 359718,
+      "sha256": "6406d7b69b82e0778d37d721e6c7b916836c0ad45f056db8b9196504fddc4064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\primary\\source-leaf.hmc",
+      "bytes": 2034091,
+      "sha256": "069007fc0300f706cbdfac148d718530b9203ad04a3be1a6b4dc0985ee4237f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\septum_mid\\source-leaf.hmc",
+      "bytes": 272359,
+      "sha256": "2b120fb868a6b34077ac00609002fe64c50b5fc41e160bfd2cd1a2c9e800e5dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\synchondrosis\\source-leaf.hmc",
+      "bytes": 297338,
+      "sha256": "05101ce3f505ac199f2babdfa49a700a67fae5d7276fa8087bdfc3e402ef92c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\synchondrosis-preplanar-contact\\source-leaf.hmc",
+      "bytes": 305525,
+      "sha256": "0f15d57ebfb06f6800bc247b1e4e8461567b3786468ab85b7cc72e4daefa9057"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "14d119bddd41f213282e53a9360958b6e7318633e95987597fa1ff1a4b56509b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "89d6e27b1dac0f80ac7ed0dbebb6ae2b52d19962c9207eec70db412290369f56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "14d119bddd41f213282e53a9360958b6e7318633e95987597fa1ff1a4b56509b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "89d6e27b1dac0f80ac7ed0dbebb6ae2b52d19962c9207eec70db412290369f56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "3df17e5011f71e94a684edd21999470a82ca11ef214502363ff1fdc06cc94b6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "86868e6acfdb11d91a85c1913ba01e4b651a9221dc1da4a21384af14a464bd3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "800500be541256815e33f2e381c62eab945af3e4dd4b0e06e3ab63f26ffb96c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "5fadb4e57e4d17bc9a4cf2e330494001a35092c1f66a9540965d15a87f6c35da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "9b9a35eae2066faf151669c78c6a7426d187548becab3f2d7dd07acdcccfcf6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "05e410277cc59eea433423a3fd33c8459881ad186dbdf48aa4a19f803ed60ff9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "5146787e755197311adc2435949c8e128ec2563ea7956a99aae42400985d4112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\dissection\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\synchondrosis\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\septum_mid\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\primary\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "14d119bddd41f213282e53a9360958b6e7318633e95987597fa1ff1a4b56509b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\primary\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "89d6e27b1dac0f80ac7ed0dbebb6ae2b52d19962c9207eec70db412290369f56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\excise-synchondrosis\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\excise-synchondrosis\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\excise-septum_mid\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\excise-septum_mid\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "3df17e5011f71e94a684edd21999470a82ca11ef214502363ff1fdc06cc94b6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "86868e6acfdb11d91a85c1913ba01e4b651a9221dc1da4a21384af14a464bd3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "800500be541256815e33f2e381c62eab945af3e4dd4b0e06e3ab63f26ffb96c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "5fadb4e57e4d17bc9a4cf2e330494001a35092c1f66a9540965d15a87f6c35da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "9b9a35eae2066faf151669c78c6a7426d187548becab3f2d7dd07acdcccfcf6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "05e410277cc59eea433423a3fd33c8459881ad186dbdf48aa4a19f803ed60ff9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "5146787e755197311adc2435949c8e128ec2563ea7956a99aae42400985d4112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\geometry-probe\\export\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "3df17e5011f71e94a684edd21999470a82ca11ef214502363ff1fdc06cc94b6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "86868e6acfdb11d91a85c1913ba01e4b651a9221dc1da4a21384af14a464bd3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "800500be541256815e33f2e381c62eab945af3e4dd4b0e06e3ab63f26ffb96c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "5fadb4e57e4d17bc9a4cf2e330494001a35092c1f66a9540965d15a87f6c35da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "9b9a35eae2066faf151669c78c6a7426d187548becab3f2d7dd07acdcccfcf6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "05e410277cc59eea433423a3fd33c8459881ad186dbdf48aa4a19f803ed60ff9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "5146787e755197311adc2435949c8e128ec2563ea7956a99aae42400985d4112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\dissection\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "5e612ec090df1bbcc580fb0a104a8d9acd434c56619eea7bb7f403e616ab35c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "e1bdfa22791c4f50d7c38b817d284b715cfcec4eeeefbe09f4be4e1882b9184c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "5e612ec090df1bbcc580fb0a104a8d9acd434c56619eea7bb7f403e616ab35c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "e1bdfa22791c4f50d7c38b817d284b715cfcec4eeeefbe09f4be4e1882b9184c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "13a9587bb064a85b136bb6bcb39587c06a90bf92a700b4ed4e276f6bee40b3e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "2a037a614d4719a06fae859440afff7d880caa9e841d38d4a8eb9a5ae7d0ffeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "b7abe00f0d733d1d17601fd48df35d1c5b350d9461759c7880776db922bfa362"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "063de43535799b6dbe2040394011546a4970eee46493915a2578910a864e25d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "ede257146d391eaa2d63266beacf7de0fb2419638975a64aeaec77c18303bfce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "4f37a008be79047de98340f06871f29f5715194abfa9191e936594b228ed2b25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "0b88e6ef4beb87fad47ff83eb575243d959e0198977fbbb616d173d06db197d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\dissection\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\synchondrosis-preplanar-contact\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 139712,
+      "sha256": "f3b6d8122c099fb15fa3e8ddff831e40506385aa9c7236be011ce9ef423d668e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\synchondrosis\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\septum_mid\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\primary\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "5e612ec090df1bbcc580fb0a104a8d9acd434c56619eea7bb7f403e616ab35c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\primary\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "e1bdfa22791c4f50d7c38b817d284b715cfcec4eeeefbe09f4be4e1882b9184c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-open-boundary\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 153920,
+      "sha256": "8f59c434c0dcfcf0889ef4fd77b8666b1a6a28cafc46b1a0cf0a345f2f5e55a6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-open-boundary\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "353e3eb6de29f0a4573bf65c610e23e0cd5663b0899b81f5805ac5f34691a034"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-coarse-field\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 150528,
+      "sha256": "4baaf7bc543c560376fbfa88e24e2ed8c14e6a7879fe466ef1109f998c65f2fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-coarse-field\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "138bc2d21e6c6f71c283b632e9e4ee37bdf4bcb93701552aeb0ef1b18c3e453b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-septum_mid\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-septum_mid\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "297b34c90c794d679b2ca7c440a50cb63c16ba621e8b758e15a70f73324d2515"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\adipose-teaching-dissection-septum-removed.10d",
+      "bytes": 244992,
+      "sha256": "15cf2a1c704efff04a30e9a13a99525a085b5e858b5adc5178767cec37c26039"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\lateral-deep-lobule.10d",
+      "bytes": 20096,
+      "sha256": "691990ebfb42b7fb32259a1353e584acd22ae89ee96397cfe6c605c4f29b7cf3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "de7fd1abc9aa6c07ce226c0ad789fc2bdd1554686957e01c363d765a1a91a6fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\lateral-superficial-lobule.10d",
+      "bytes": 20096,
+      "sha256": "f54fa7deab25364b8165a726c5e11af5ad7a8091f804fe913ce010cf912b2638"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "a157c01245e65af4a2b6cee1a2e96be7ac1a68495e01a4e2bc380eacd282ff1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "633eac92e0f0f41a3065e7d31d53eb21d0ef0d857ac0e1c328e791786e6b1ef6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "ec5d7d1c6accfbf24891ee072f169191a4614f7e5767b570d2fa0ed2f0571c14"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "d7d08d6b3692ba2d261ff637a74d5e154dfea4154b512837abd6f45f5ec156cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "3ca5cae349654e866cfe38fe42f3c305ee3b87c1dc7424af37b0e0f1e64ee867"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\saupe-iii-teaching-dissection-cartilage-removed.10d",
+      "bytes": 162880,
+      "sha256": "9324d21931196e315d3f12b8d6c5de19c30fbec73f08f26639c69de1dba2c6df"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "e125c440c1656cbd82d837ac37142eccce57a0470f9417dbda42149fda099258"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "7754b68c2c4106f0fbff35d4e1ee908be575fe1f62ab38b54f4b7a931f5bbcdd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "7570f57bf19c7508619da54d541fe5975b7097bb8895c9d476ff637975175e09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-rejected-winding\\export\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "0b5085e09ba9a323063879da90992f25b83db5af361c28abcfc8bb927a79cb83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "297b34c90c794d679b2ca7c440a50cb63c16ba621e8b758e15a70f73324d2515"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "13a9587bb064a85b136bb6bcb39587c06a90bf92a700b4ed4e276f6bee40b3e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "2a037a614d4719a06fae859440afff7d880caa9e841d38d4a8eb9a5ae7d0ffeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "b7abe00f0d733d1d17601fd48df35d1c5b350d9461759c7880776db922bfa362"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "a157c01245e65af4a2b6cee1a2e96be7ac1a68495e01a4e2bc380eacd282ff1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "063de43535799b6dbe2040394011546a4970eee46493915a2578910a864e25d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "ede257146d391eaa2d63266beacf7de0fb2419638975a64aeaec77c18303bfce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "340b4c0926de27dd3077aaefd19910f7f0fb23270dad19da8d8d04c2cc984066"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "d7d08d6b3692ba2d261ff637a74d5e154dfea4154b512837abd6f45f5ec156cb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "0b88e6ef4beb87fad47ff83eb575243d959e0198977fbbb616d173d06db197d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "dc209c836800fed24ce65b6c127634be272eb29fef4eb18e7cd4ef2553d1fb1f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe-preplanar-contact\\export\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "0b5085e09ba9a323063879da90992f25b83db5af361c28abcfc8bb927a79cb83"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "13a9587bb064a85b136bb6bcb39587c06a90bf92a700b4ed4e276f6bee40b3e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "2a037a614d4719a06fae859440afff7d880caa9e841d38d4a8eb9a5ae7d0ffeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "b7abe00f0d733d1d17601fd48df35d1c5b350d9461759c7880776db922bfa362"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "063de43535799b6dbe2040394011546a4970eee46493915a2578910a864e25d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "ede257146d391eaa2d63266beacf7de0fb2419638975a64aeaec77c18303bfce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "4f37a008be79047de98340f06871f29f5715194abfa9191e936594b228ed2b25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "0b88e6ef4beb87fad47ff83eb575243d959e0198977fbbb616d173d06db197d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\geometry-probe\\export\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "13a9587bb064a85b136bb6bcb39587c06a90bf92a700b4ed4e276f6bee40b3e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "2a037a614d4719a06fae859440afff7d880caa9e841d38d4a8eb9a5ae7d0ffeb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "b7abe00f0d733d1d17601fd48df35d1c5b350d9461759c7880776db922bfa362"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "063de43535799b6dbe2040394011546a4970eee46493915a2578910a864e25d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "ede257146d391eaa2d63266beacf7de0fb2419638975a64aeaec77c18303bfce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "4f37a008be79047de98340f06871f29f5715194abfa9191e936594b228ed2b25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "0b88e6ef4beb87fad47ff83eb575243d959e0198977fbbb616d173d06db197d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\dissection\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "14d119bddd41f213282e53a9360958b6e7318633e95987597fa1ff1a4b56509b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "89d6e27b1dac0f80ac7ed0dbebb6ae2b52d19962c9207eec70db412290369f56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "3df17e5011f71e94a684edd21999470a82ca11ef214502363ff1fdc06cc94b6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "86868e6acfdb11d91a85c1913ba01e4b651a9221dc1da4a21384af14a464bd3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "800500be541256815e33f2e381c62eab945af3e4dd4b0e06e3ab63f26ffb96c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "5fadb4e57e4d17bc9a4cf2e330494001a35092c1f66a9540965d15a87f6c35da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "9b9a35eae2066faf151669c78c6a7426d187548becab3f2d7dd07acdcccfcf6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "05e410277cc59eea433423a3fd33c8459881ad186dbdf48aa4a19f803ed60ff9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "5146787e755197311adc2435949c8e128ec2563ea7956a99aae42400985d4112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\dissection\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\synchondrosis\\export\\bipartite-patellar-synchondrosis-cleft.10d",
+      "bytes": 136256,
+      "sha256": "27901a5fc892ec04b2a0cd504c3893afaa77d2bb609a412c0b6e087eae252e9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\septum_mid\\export\\retinaculum-cutis-interlobular-cleft.10d",
+      "bytes": 125760,
+      "sha256": "7b4a89adca3d841cb840d6e4837dfd6b8b1244b679128831e6b5d8158d9a90ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\primary\\export\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.10d",
+      "bytes": 759040,
+      "sha256": "14d119bddd41f213282e53a9360958b6e7318633e95987597fa1ff1a4b56509b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\primary\\export\\pre-rig-primary.10d",
+      "bytes": 756224,
+      "sha256": "89d6e27b1dac0f80ac7ed0dbebb6ae2b52d19962c9207eec70db412290369f56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-synchondrosis\\export\\central-fibrocartilage-excision.10d",
+      "bytes": 658560,
+      "sha256": "0d6ac578afcf2b4ff56a5c47d8b77a10c78b50c314c8d646da82b0d9c702297a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-synchondrosis\\export\\dissection\\central-fibrocartilage-excision-extracted-tissue.10d",
+      "bytes": 17344,
+      "sha256": "4d062d2f26e18b2e510dc2a7856b98e622488552010f7f9d2760d4d434ae9534"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-septum_mid\\export\\central-retinacular-septum-excision.10d",
+      "bytes": 136832,
+      "sha256": "4d0ed422f0d1097136b89189a5f1e1bf0a0113484868a458bc9f2669e761519a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-septum_mid\\export\\dissection\\central-retinacular-septum-excision-extracted-tissue.10d",
+      "bytes": 14208,
+      "sha256": "fb3f2c634515c35ceebceca4b05fd5e0a077d9cda0020cebf169bb607a0eb03c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\accessory.10d",
+      "bytes": 27520,
+      "sha256": "2decdf73628e43bc5598e5f966b7cd02ec02fb9b62dadecaa86b5603285c9e24"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\adipose-midseptum-footprint-exposure.10d",
+      "bytes": 244992,
+      "sha256": "3df17e5011f71e94a684edd21999470a82ca11ef214502363ff1fdc06cc94b6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\lateral-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "86868e6acfdb11d91a85c1913ba01e4b651a9221dc1da4a21384af14a464bd3d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\lateral-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "800500be541256815e33f2e381c62eab945af3e4dd4b0e06e3ab63f26ffb96c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\main-body.10d",
+      "bytes": 38720,
+      "sha256": "d9e57ab6bf7a0950231e0dcb7b208bbc3928cfaab1081d6790f0911d20506899"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\medial-inner-lobule.10d",
+      "bytes": 20096,
+      "sha256": "5fadb4e57e4d17bc9a4cf2e330494001a35092c1f66a9540965d15a87f6c35da"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\medial-outer-lobule.10d",
+      "bytes": 20096,
+      "sha256": "9b9a35eae2066faf151669c78c6a7426d187548becab3f2d7dd07acdcccfcf6f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\occupied-entire-model.10d",
+      "bytes": 471808,
+      "sha256": "05e410277cc59eea433423a3fd33c8459881ad186dbdf48aa4a19f803ed60ff9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\occupied-patella.10d",
+      "bytes": 200832,
+      "sha256": "db37b029e04bcefa09fcb9c23b52dcf39e8dec28651917acdc536339dae43261"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\occupied-superficial-adipose.10d",
+      "bytes": 274560,
+      "sha256": "5146787e755197311adc2435949c8e128ec2563ea7956a99aae42400985d4112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\saupe-iii-bone-footprint-exposure.10d",
+      "bytes": 162816,
+      "sha256": "f830776cd4764733d0cbe34e70f873a4acc4167bd1a899d2841bffd226593d22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\septum-lateral.10d",
+      "bytes": 14080,
+      "sha256": "1183400b5396457a016c0c591b9d6e616a0cb87ad5a914fba7fe89798a4227e9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\septum-medial.10d",
+      "bytes": 14080,
+      "sha256": "06d33b1caad570ba2ed73daaa92d05b3dbfe112835eb9866807b3723bd04e996"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\septum-mid.10d",
+      "bytes": 14016,
+      "sha256": "5cbf044c6549f827ad2c760dc3a6456e9b3b139cd103217d15499a6304e3127e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\geometry-probe\\export\\synchondrosis.10d",
+      "bytes": 18816,
+      "sha256": "97bcadcaf398b9792208e983ea4a1a5ff96767e7ac36ee78815229f5d17d8e29"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12241,
+      "sha256": "201881af5b6fa8517d9ec2a455e235fa09d6d3cece6b70f1722883d5c04833ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\element.q42",
+      "bytes": 12241,
+      "sha256": "8c760348fff576a94906a1d6c04fa154664fc28698dd20f4961283664fdbfeac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12241,
+      "sha256": "e571de2c010f9644e096b7bd0c8f064a64b8f478a39ef3cd90a722bfc6aa087f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\element.q42",
+      "bytes": 12241,
+      "sha256": "9e2d416d5363238342130d480983deb7a708b2d8c610c94a1311057cd4c92970"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\semantics\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12241,
+      "sha256": "e571de2c010f9644e096b7bd0c8f064a64b8f478a39ef3cd90a722bfc6aa087f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\semantics\\element.q42",
+      "bytes": 12241,
+      "sha256": "9e2d416d5363238342130d480983deb7a708b2d8c610c94a1311057cd4c92970"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\semantics\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12241,
+      "sha256": "e571de2c010f9644e096b7bd0c8f064a64b8f478a39ef3cd90a722bfc6aa087f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\semantics\\element.q42",
+      "bytes": 12241,
+      "sha256": "9e2d416d5363238342130d480983deb7a708b2d8c610c94a1311057cd4c92970"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\semantics\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12241,
+      "sha256": "201881af5b6fa8517d9ec2a455e235fa09d6d3cece6b70f1722883d5c04833ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\semantics\\element.q42",
+      "bytes": 12241,
+      "sha256": "8c760348fff576a94906a1d6c04fa154664fc28698dd20f4961283664fdbfeac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\semantics\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12241,
+      "sha256": "201881af5b6fa8517d9ec2a455e235fa09d6d3cece6b70f1722883d5c04833ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\semantics\\element.q42",
+      "bytes": 12241,
+      "sha256": "8c760348fff576a94906a1d6c04fa154664fc28698dd20f4961283664fdbfeac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\semantics\\adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2.q42",
+      "bytes": 12822,
+      "sha256": "4c7bccc726a3c98e3aca4c43567479ad657f5efb422bcd27105cc3a49cf15b71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 12822,
+      "sha256": "a44979f5f87e28690f2fea84034081d1cc411d67fc5a03c12fccbb1f1660aec5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\strict\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\synchondrosis\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\section-sources\\excise-synchondrosis\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-b-before-excision-graph\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\strict\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\synchondrosis-preplanar-contact\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "844d70c000a85432b8fd0090aff1b042bd9f4c53633ca8ee38c128060a3a17b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\synchondrosis\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-open-boundary\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 969,
+      "sha256": "bbf3de0a5b1712b71741e6779764919fde11734a6489cc56f60ee19235a15003"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis-rejected-coarse-field\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 967,
+      "sha256": "fb602fb1ec5ebde3c39a92f39ab27e88694e46bbd4f257df57e86159dac16354"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\section-sources\\excise-synchondrosis\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\superseded-native-a-footprint-calibration\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\strict\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\synchondrosis\\export\\sections\\coronal-saupe-iii-patella.json",
+      "bytes": 978,
+      "sha256": "25706c4f5f1f349e2135cd661d32130ee09938fe9ac77886867f5a05422ae933"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2\\canonical\\section-sources\\excise-synchondrosis\\export\\sections\\coronal-saupe-iii-patella-teaching-central-fibrocartilage-excision.json",
+      "bytes": 1287,
+      "sha256": "774fdb574d6d9996e3749aa01010e764e069e85d9f3a9bc11422f14982df685d"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

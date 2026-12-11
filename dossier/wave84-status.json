@@ -1,0 +1,9 @@
+{
+  "job": "VAR-BONE-JOINT",
+  "assetId": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:adult-subcutaneous-adipose-retinacula-cutis-lobules-and-bipartite-patella-saupe-iii-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The native variant comparison includes a Saupe III bipartite patella and a separate retinacula-cutis adipose specimen.",
+  "openScope": "Other patellar variants, development, symptoms and clinical prevalence remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave65\\var-adipose-patella-r2"
+}
